@@ -95,7 +95,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-acti
 </head>
 <body>
 <main id="stage">
-  <canvas id="cv" role="img" aria-label="Fotos de Kayo, Irae, Dayane e Daniel orbitando três anéis, aproximando-se do centro conforme o show chega" tabindex="0"></canvas>
+  <canvas id="cv" role="img" aria-label="Fotos de Kayo, Marcela, Irae, Dayane e Daniel orbitando três anéis, aproximando-se do centro conforme o show chega" tabindex="0"></canvas>
 
   <header id="top" class="ui">
     <p class="kicker">NADA É POR ACASO</p>
@@ -139,10 +139,11 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-acti
 const DAY = 864e5;
 const START = Date.parse('2026-12-02T00:00:00-03:00');          // dia em que a contagem começou
 const PEOPLE = [
-  { id:'kayo',   name:'Kayo',   photo:'photos/kayo.jpg',   shows:['2027-07-01'],               ring:0, spread:1.0 },
-  { id:'irae',   name:'Irae',   photo:'photos/irae.jpg',   shows:['2027-07-09'],               ring:1, spread:0.55 },
-  { id:'dayane', name:'Dayane', photo:'photos/dayane.jpg', shows:['2027-07-09'],               ring:1, spread:0.55, phase:Math.PI },
-  { id:'daniel', name:'Daniel', photo:'photos/daniel.jpg', shows:['2027-07-11','2027-07-25'],  ring:2, spread:0.8 }
+  { id:'kayo',    name:'Kayo',    photo:'photos/kayo.jpg',    shows:['2027-07-09'],               ring:0, spread:1.0 },
+  { id:'marcela', name:'Marcela', photo:'photos/marcela.jpg', shows:['2027-07-09'],               ring:0, spread:1.0, phase:Math.PI },
+  { id:'irae',    name:'Irae',    photo:'photos/irae.jpg',    shows:['2027-07-25'],               ring:1, spread:0.55 },
+  { id:'dayane',  name:'Dayane',  photo:'photos/dayane.jpg',  shows:['2027-07-11'],               ring:1, spread:0.55, phase:Math.PI },
+  { id:'daniel',  name:'Daniel',  photo:'photos/daniel.jpg',  shows:['2027-07-11','2027-07-25'],  ring:2, spread:0.8 }
 ];
 const CITY = {};   // ex.: CITY['2027-07-01'] = 'Brasília'
 
